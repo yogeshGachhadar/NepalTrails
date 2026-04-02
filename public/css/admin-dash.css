@@ -1,0 +1,120 @@
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Raleway', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: var(--dark);
+  color: #fff;
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+}
+.sidebar .brand h2 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+.sidebar .brand span {
+  color: var(--green);
+}
+.sidebar-nav {
+  list-style: none;
+  margin-top: 2rem;
+  padding: 0;
+}
+.sidebar-nav li {
+  margin: 1rem 0;
+}
+.sidebar-nav li a {
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  transition: var(--trans);
+}
+.sidebar-nav li a i {
+  margin-right: 10px;
+}
+.sidebar-nav li a:hover {
+  color: var(--green);
+}
+
+/* Main content */
+.main-content {
+  margin-left: 250px;
+  padding: 2rem;
+  flex: 1;
+  background: var(--light-grey);
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dashboard-header h1 {
+  font-size: 2rem;
+  color: var(--dark);
+}
+
+/* Cards */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.card h3 {
+  margin-bottom: 1rem;
+  color: var(--green);
+}
+.card p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+/* Profile dropdown */
+.profile-dropdown {
+  position: relative;
+}
+.profile-icon i {
+  font-size: 2rem;
+  color: var(--dark);
+  cursor: pointer;
+}
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.15);
+  list-style: none;
+  padding: 0.5rem 0;
+  min-width: 150px;
+  display: none;
+}
+.dropdown-menu li a,
+.dropdown-link {
+  display: block;
+  padding: 10px 16px;
+  color: var(--dark);
+  text-decoration: none;
+  transition: var(--trans);
+}
+.dropdown-menu li a:hover,
+.dropdown-link:hover {
+  background: var(--green);
+  color: #fff;
+}
